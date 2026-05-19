@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import Chatbot from './Chatbot';
 import { 
   ShoppingBag, 
   Heart, 
@@ -2510,6 +2511,9 @@ function App() {
           </div>
         </div>
       </footer>
+
+      {/* ===== FLOATING AI CHATBOT ===== */}
+      <Chatbot />
     </div>
   );
 }
